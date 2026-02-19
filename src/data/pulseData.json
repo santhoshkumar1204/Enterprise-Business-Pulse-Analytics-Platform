@@ -1,0 +1,56 @@
+{
+  "pulseScore": 74,
+  "riskIndex": 32,
+  "stabilityIndex": 81,
+  "momentumIndex": 67,
+  "sentimentIndex": 72,
+  "domainScores": {
+    "workforceScore": 72,
+    "customerScore": 68,
+    "financialScore": 81,
+    "operationalScore": 74
+  },
+  "commandCenter": {
+    "pulseScore": 74,
+    "activeAlerts": 4,
+    "forecastChange": 3.2,
+    "systemHealth": "operational",
+    "dataSyncStatus": "synced",
+    "lastUpdate": "2 min ago"
+  },
+  "trendNarratives": {
+    "sentiment": "Workforce sentiment shows recovery momentum after Q2 intervention — up 6 points over 30 days with Engineering leading the rebound.",
+    "churn": "Customer churn probability is concentrated in Support and Sales — recommend targeted retention campaigns for at-risk segments.",
+    "revenue": "Revenue growth shows consistent upward momentum over the last 30 days, with Q4 projections exceeding budget by 4.2%.",
+    "radar": "Department performance is strongest in Efficiency and Delivery, with Innovation scoring below the 60th percentile — consider R&D investment.",
+    "risk": "Risk volatility has been trending upward since Day 18, with 3 breach events detected. Monitor closely for threshold activation."
+  },
+  "kpiComparison": {
+    "month": [
+      { "label": "Pulse Score", "current": 74, "previous": 68 },
+      { "label": "Risk Index", "current": 32, "previous": 41 },
+      { "label": "Stability", "current": 81, "previous": 76 },
+      { "label": "Momentum", "current": 67, "previous": 59 },
+      { "label": "Sentiment", "current": 72, "previous": 65 }
+    ],
+    "department": [
+      { "label": "Sales", "current": 78, "previous": 71 },
+      { "label": "Engineering", "current": 82, "previous": 80 },
+      { "label": "Marketing", "current": 69, "previous": 62 },
+      { "label": "HR", "current": 75, "previous": 73 },
+      { "label": "Finance", "current": 85, "previous": 82 }
+    ],
+    "forecast": [
+      { "label": "Q1", "current": 14.2, "previous": 12.8 },
+      { "label": "Q2", "current": 18.1, "previous": 15.5 },
+      { "label": "Q3", "current": 22.4, "previous": 19.2 },
+      { "label": "Q4", "current": 26.8, "previous": 23.1 }
+    ]
+  },
+  "aiInsights": [
+    { "type": "risk", "title": "Risk Correlation Detected", "text": "Financial volatility and workforce sentiment decline are showing 0.78 correlation over the last 30 days, suggesting interconnected stress factors." },
+    { "type": "anomaly", "title": "Anomaly in Support Metrics", "text": "Customer complaint resolution time deviated 2.3σ from the rolling average — automated triage pipeline may be degraded." },
+    { "type": "opportunity", "title": "Growth Opportunity Identified", "text": "Engineering delivery velocity improved 18% this quarter. Consider reallocating 10% budget from Marketing to Product to capitalize on momentum." },
+    { "type": "correlation", "title": "Cross-Domain Signal", "text": "Employee retention rate in Sales correlates 0.82 with customer NPS, suggesting that stabilizing the Sales team could directly improve customer satisfaction." }
+  ]
+}

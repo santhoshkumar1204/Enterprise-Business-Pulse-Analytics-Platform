@@ -1,0 +1,19 @@
+{
+  "defaultParams": {
+    "workforceCost": 50,
+    "marketingSpend": 50,
+    "retentionRate": 70,
+    "opEfficiency": 65
+  },
+  "sliderConfig": [
+    { "key": "workforceCost", "label": "Workforce Cost", "min": 0, "max": 100 },
+    { "key": "marketingSpend", "label": "Marketing Spend", "min": 0, "max": 100 },
+    { "key": "retentionRate", "label": "Customer Retention Rate", "min": 0, "max": 100 },
+    { "key": "opEfficiency", "label": "Operational Efficiency", "min": 0, "max": 100 }
+  ],
+  "baseMetrics": {
+    "pulseScore": 74,
+    "revenueImpact": 24.5,
+    "riskVariation": 32
+  }
+}

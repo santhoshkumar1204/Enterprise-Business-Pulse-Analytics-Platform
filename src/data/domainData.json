@@ -1,0 +1,112 @@
+{
+  "departments": [
+    {
+      "name": "Engineering",
+      "kpiScore": 87,
+      "pulseContribution": 24,
+      "riskExposure": 12,
+      "trend": "up",
+      "workforceScore": 78,
+      "customerScore": 72,
+      "financialScore": 85,
+      "operationalScore": 82
+    },
+    {
+      "name": "Sales",
+      "kpiScore": 78,
+      "pulseContribution": 20,
+      "riskExposure": 18,
+      "trend": "stable",
+      "workforceScore": 65,
+      "customerScore": 80,
+      "financialScore": 78,
+      "operationalScore": 71
+    },
+    {
+      "name": "Marketing",
+      "kpiScore": 72,
+      "pulseContribution": 15,
+      "riskExposure": 22,
+      "trend": "up",
+      "workforceScore": 70,
+      "customerScore": 62,
+      "financialScore": 74,
+      "operationalScore": 68
+    },
+    {
+      "name": "Support",
+      "kpiScore": 65,
+      "pulseContribution": 18,
+      "riskExposure": 28,
+      "trend": "down",
+      "workforceScore": 58,
+      "customerScore": 55,
+      "financialScore": 70,
+      "operationalScore": 63
+    },
+    {
+      "name": "HR",
+      "kpiScore": 70,
+      "pulseContribution": 12,
+      "riskExposure": 15,
+      "trend": "stable",
+      "workforceScore": 75,
+      "customerScore": 60,
+      "financialScore": 72,
+      "operationalScore": 69
+    },
+    {
+      "name": "Finance",
+      "kpiScore": 82,
+      "pulseContribution": 11,
+      "riskExposure": 20,
+      "trend": "down",
+      "workforceScore": 72,
+      "customerScore": 65,
+      "financialScore": 88,
+      "operationalScore": 76
+    },
+    {
+      "name": "Operations",
+      "kpiScore": 76,
+      "pulseContribution": 16,
+      "riskExposure": 17,
+      "trend": "up",
+      "workforceScore": 68,
+      "customerScore": 70,
+      "financialScore": 76,
+      "operationalScore": 80
+    },
+    {
+      "name": "Product",
+      "kpiScore": 80,
+      "pulseContribution": 19,
+      "riskExposure": 14,
+      "trend": "up",
+      "workforceScore": 76,
+      "customerScore": 74,
+      "financialScore": 80,
+      "operationalScore": 78
+    }
+  ],
+  "dataSources": [
+    { "id": "1", "name": "SAP ERP", "type": "ERP", "status": "connected", "lastSync": "2 min ago", "dataFreshness": "fresh", "qualityScore": 98, "reliability": "high" },
+    { "id": "2", "name": "Salesforce CRM", "type": "CRM", "status": "connected", "lastSync": "5 min ago", "dataFreshness": "fresh", "qualityScore": 95, "reliability": "high" },
+    { "id": "3", "name": "Workday HRMS", "type": "HRMS", "status": "connected", "lastSync": "10 min ago", "dataFreshness": "fresh", "qualityScore": 92, "reliability": "high" },
+    { "id": "4", "name": "Oracle Financials", "type": "Finance", "status": "disconnected", "lastSync": "Never", "dataFreshness": "expired", "qualityScore": 0, "reliability": "low" },
+    { "id": "5", "name": "CSV Upload", "type": "CSV", "status": "disconnected", "lastSync": "Never", "dataFreshness": "expired", "qualityScore": 0, "reliability": "low" },
+    { "id": "6", "name": "REST API", "type": "API", "status": "error", "lastSync": "Failed 1h ago", "dataFreshness": "stale", "qualityScore": 45, "reliability": "medium" }
+  ],
+  "metricsLibrary": [
+    { "id": "1", "name": "Enterprise Pulse Score", "description": "Composite health metric combining all signal domains", "source": "All Sources", "formula": "Σ(wᵢ × Sᵢ) / n", "category": "Core" },
+    { "id": "2", "name": "Risk Index", "description": "Aggregate risk exposure across financial, operational, and market vectors", "source": "Finance, Operations", "formula": "√(Σ(rᵢ²)) × volatility_factor", "category": "Risk" },
+    { "id": "3", "name": "Stability Index", "description": "Measures consistency and predictability of operational metrics", "source": "Operations, HR", "formula": "1 - (σ / μ) × 100", "category": "Operations" },
+    { "id": "4", "name": "Momentum Index", "description": "Rate of change indicator across all KPIs over rolling window", "source": "All Sources", "formula": "Δ(KPI_avg) / Δt × normalization_constant", "category": "Core" },
+    { "id": "5", "name": "Sentiment Index", "description": "Workforce and customer sentiment composite", "source": "HRMS, CRM", "formula": "0.6 × employee_NPS + 0.4 × customer_satisfaction", "category": "People" },
+    { "id": "6", "name": "Churn Probability", "description": "Predicted customer churn rate by department", "source": "CRM, Support", "formula": "logistic_regression(tenure, satisfaction, usage_frequency)", "category": "Customer" },
+    { "id": "7", "name": "Revenue Forecast", "description": "12-month projected revenue with confidence bands", "source": "Finance, CRM", "formula": "ARIMA(p,d,q) + seasonal_adjustment", "category": "Finance" },
+    { "id": "8", "name": "Operational Efficiency", "description": "Resource utilization vs output ratio", "source": "ERP, Operations", "formula": "output_value / (labor_cost + material_cost + overhead)", "category": "Operations" },
+    { "id": "9", "name": "Alert Severity Score", "description": "Weighted urgency score for triggered alerts", "source": "All Sources", "formula": "impact × probability × (1 / time_to_resolution)", "category": "Risk" },
+    { "id": "10", "name": "Data Quality Index", "description": "Measures completeness, accuracy, and timeliness of source data", "source": "All Sources", "formula": "(completeness × 0.4 + accuracy × 0.35 + timeliness × 0.25) × 100", "category": "Governance" }
+  ]
+}
